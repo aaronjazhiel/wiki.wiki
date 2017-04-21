@@ -132,6 +132,18 @@
 
 http://4.193.3.28/csb/
 
+
+Debemos de colocar este json en esa parte
+
+db.getCollection('banks').find({})
+
+{
+    "_id" : 4.0,
+    "name" : "multiva",
+    "userSessionTimeout" : 600.0,
+    "routingKey" : "multivaTranslator"
+}
+
 # INSTALACION DE GRADLE
 
 `* Glade busqueda`
