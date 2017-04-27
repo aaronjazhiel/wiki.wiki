@@ -16,6 +16,7 @@
 
 `* sudo systemctl status docker`
 
+
 `* sudo usermod -aG docker $(whoami)`
 
 `* reiniciar `
@@ -156,7 +157,13 @@ db.getCollection('banks').find({})
 
 # Comando de mongo db y redis
 
-` verifica el estado de mongo sudo systemctl status redis`
+` *verifica el estado de mongo sudo systemctl status redis`
+
+`*para mongo service mongod stop`
+
+`*revisar si el servicio esta arriba netstat -plut`
+
+
 
 
 
