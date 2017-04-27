@@ -166,6 +166,8 @@ db.getCollection('banks').find({})
 ` * configuración  nano /etc/mongod.conf`
 
 
+`para ver en donde esta escuchando netstat -nlpt | grep 6379`
+
 
 
 
