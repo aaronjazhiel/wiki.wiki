@@ -163,6 +163,9 @@ db.getCollection('banks').find({})
 
 `*revisar si el servicio esta arriba netstat -plut`
 
+` * configuración  nano /etc/mongod.conf`
+
+
 
 
 
