@@ -156,7 +156,7 @@ db.getCollection('banks').find({})
 
 # Comando de mongo db y redis
 
-* verifica el estado de mongo sudo systemctl status redis
+` verifica el estado de mongo sudo systemctl status redis`
 
 
 
