@@ -154,3 +154,9 @@ db.getCollection('banks').find({})
 
 `* JWT`
 
+# Comando de mongo db y redis
+
+* verifica el estado de mongo sudo systemctl status redis
+
+
+
