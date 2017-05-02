@@ -171,7 +171,7 @@ db.getCollection('banks').find({})
 
 `comando para verificar que pid esta usando el puerto fuser -n tcp 3000`
 
-`Que servicio esta usando ese proceso`.
+`Que servicio esta usando ese proceso $ ps x | grep 7425`.
 
 
 
