@@ -169,6 +169,16 @@ db.getCollection('banks').find({})
 `para ver en donde esta escuchando netstat -nlpt | grep 6379`
 
 
+`comando para verificar que pid esta usando el puerto fuser -n tcp 3000`
+
+`Que servicio esta usando ese proceso`.
+
+
+
+
+
+
+
 
 
 
