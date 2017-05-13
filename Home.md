@@ -173,6 +173,9 @@ db.getCollection('banks').find({})
 
 `Que servicio esta usando ese proceso $ ps x | grep 7425`.
 
+WIKY PARA SABER PERFOMAR
+https://alexecollins.com/spring-boot-performance/
+
 
 
 
