@@ -184,10 +184,10 @@ https://leakforums.net/thread-819283?tid=819283&&pq=1
 
 
 
-  cd /etc/modprobe.d/
-  ls
-  sudo nano list.conf debemos de poner  el siguiente texto  blacklist ideapad-laptop
-  init 6 
+ ` cd /etc/modprobe.d/`
+  `ls`
+  `sudo nano list.conf debemos de poner  el siguiente texto  blacklist ideapad-laptop`
+  `init 6 `
 
 
 
