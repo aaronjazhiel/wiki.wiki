@@ -190,6 +190,9 @@ https://leakforums.net/thread-819283?tid=819283&&pq=1
   `init 6 `
 
 
+https://docs.google.com/spreadsheets/d/1USjv9fNW2d3EUrg2H5iG1XXiOwoPg0TF7aliUEjsaW8/edit#gid=180824860
+
+
 
 
 
