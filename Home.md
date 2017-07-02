@@ -195,6 +195,7 @@ https://docs.google.com/spreadsheets/d/1USjv9fNW2d3EUrg2H5iG1XXiOwoPg0TF7aliUEjs
 
 conEmu
 
+tmux
 
 
 
