@@ -205,6 +205,37 @@ launchy
 http://pingendo.com/
 
 
+netstat -anp | grep [no del puerto]
+Si el puerto esta ocupado tendremos una salida así:
+(Not all processes could be identified, non-owned process info will not be shown, you would have to be root to see it all.)
+tcp 0 0 :::11925 :::* LISTEN 17567/java
+La última línea indica el número de proceso. En ese caso podemos hacer
+ps aux | grep 17567
+
+
+U= user01
+P= TfbXOjMq4
+ 
+U=user02
+P= cg3pY6Okj
+ 
+U=user03
+P= q83307VqB
+ 
+U=user04
+P= MH5XFhOEo
+ 
+U=user05
+P= uMnXa6IJ5
+
+
+USUARIOS              CONTRASEÑAS
+QAPRUCOM          SCr4a5i3---usuario mas amplio de controversias
+QAPRUTEC          x3qEHq9B ---usuario de compañia
+pbasipac          L0sC4b0s ---admin amis, alta de usuarios, fechas
+
+
+
 
 
 
