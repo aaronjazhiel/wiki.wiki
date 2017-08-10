@@ -234,8 +234,9 @@ QAPRUCOM          SCr4a5i3---usuario mas amplio de controversias
 QAPRUTEC          x3qEHq9B ---usuario de compañia
 pbasipac          L0sC4b0s ---admin amis, alta de usuarios, fechas
 
-
-
+192.10.10.190 (puerto 5000) 
+Usuario:     sipac_read
+Password:  s1p4cl30
 
 
 
