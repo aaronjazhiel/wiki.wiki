@@ -238,6 +238,7 @@ pbasipac          L0sC4b0s ---admin amis, alta de usuarios, fechas
 Usuario:     sipac_read
 Password:  s1p4cl30
 
+la installation driver es /home/ubuntu/wso2dss-3.5.1/repository/components/lib
 
 
 
