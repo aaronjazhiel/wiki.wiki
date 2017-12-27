@@ -1,1 +1,1 @@
-prueba
+*  mv LocalSettings.php volumenes/
