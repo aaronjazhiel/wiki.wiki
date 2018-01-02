@@ -1,5 +1,7 @@
 Pasos para levantar un contenedor de wikimedia
 
+Lo importante es el archivo de configuración 
+
 *  mv LocalSettings.php volumenes/
 
 * docker run         --name mysql-wiki        
